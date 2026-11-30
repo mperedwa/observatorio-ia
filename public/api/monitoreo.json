@@ -1,12 +1,12 @@
 {
   "version": "0.1.0",
-  "lastUpdate": "2026-11-20T00:00:00.000Z",
+  "lastUpdate": "2026-11-29T00:00:00.000Z",
   "count": 8,
   "source": "https://observatorioia.org",
   "license": "CC BY 4.0",
   "data": {
     "schemaVersion": 1,
-    "fechaCorte": "2026-11-20",
+    "fechaCorte": "2026-11-29",
     "politica": {
       "descripcion": {
         "es": "La agenda de revisión separa la vigilancia automática de la decisión editorial. Una alerta abre una revisión; no cambia por sí sola el catálogo, el estado de un expediente ni la evidencia de ejecución.",
@@ -136,7 +136,7 @@
         "fechaUltimaRevision": "2026-11-05",
         "fechaProximaRevision": "2026-12-05",
         "alcance": {
-          "cantidad": 20,
+          "cantidad": 21,
           "unidad": {
             "es": "iniciativas",
             "en": "initiatives"
@@ -270,6 +270,102 @@
       }
     ],
     "revisiones": [
+      {
+        "id": "revision-enia-plan-accion-2026-11-29-ccss",
+        "fecha": "2026-11-29",
+        "frenteId": "enia-plan-accion",
+        "resultado": "cambio-publicado",
+        "alcanceRevision": "parcial",
+        "resumen": {
+          "es": "Se incorpora el reporte de MICITT sobre AIDA y CLEO como evidencia para el cruce parcial de la cartera de IA de la CCSS. La medición del indicador institucional sigue pendiente.",
+          "en": "MICITT’s report on AIDA and CLEO is added to the partial crosswalk for the CCSS AI portfolio. The institutional indicator still requires measurement."
+        },
+        "notaValidacion": {
+          "es": "CCSS · evidencia adicional para cruce parcial",
+          "en": "CCSS · additional evidence for partial match"
+        },
+        "fuenteUrl": "https://micitt.go.cr/el-sector-informa/expertos-de-tecnologia-del-sector-publico-analizaron-avances-en-digitalizacion",
+        "transiciones": [
+          {
+            "objetoTipo": "intervencion-enia",
+            "objetoId": "enia-4-1-3-15",
+            "campo": "evidenciasExternas",
+            "antes": null,
+            "despues": "micitt-foro-ccss-2026-11-24"
+          }
+        ]
+      },
+      {
+        "id": "revision-catalogo-seguimiento-2026-11-29-cetac",
+        "fecha": "2026-11-29",
+        "frenteId": "catalogo-seguimiento",
+        "resultado": "cambio-publicado",
+        "alcanceRevision": "parcial",
+        "resumen": {
+          "es": "Aviación Civil figura con una adjudicación, un contrato notificado y una orden de inicio para el 4 de diciembre. La verificación de entrega y uso queda pendiente.",
+          "en": "Civil Aviation has an award, a notified contract, and a start order for December 4. Delivery and use remain to be verified."
+        },
+        "notaValidacion": {
+          "es": "SICOP · inicio contractual previsto",
+          "en": "SICOP · scheduled contract start"
+        },
+        "fuenteUrl": "https://www.sicop.go.cr/moduloPcont/pcont/ctract/es/CE_CEJ_ESQ002.jsp?cartelNo=20261101479&cartelSeq=00",
+        "transiciones": [
+          {
+            "objetoTipo": "proyecto",
+            "objetoId": "cetac-ia-contratacion-publica",
+            "campo": "estadoCatalogo",
+            "antes": null,
+            "despues": "seguimiento"
+          }
+        ]
+      },
+      {
+        "id": "revision-catalogo-seguimiento-2026-11-29-ccss",
+        "fecha": "2026-11-29",
+        "frenteId": "catalogo-seguimiento",
+        "resultado": "cambio-publicado",
+        "alcanceRevision": "parcial",
+        "resumen": {
+          "es": "El foro de MICITT aporta fases reportadas para AIDA y CLEO, el alcance del ecosistema LIDIA y las metas financiadas de CONECTA. Se actualizan las fichas existentes y se conserva el alcance del piloto verificado de diabetes.",
+          "en": "The MICITT forum reports the stages of AIDA and CLEO, the scope of the LIDIA ecosystem, and funded goals for CONECTA. Existing records are updated and the scope of the verified diabetes pilot is preserved."
+        },
+        "notaValidacion": {
+          "es": "MICITT · reporte institucional y metas",
+          "en": "MICITT · institutional reporting and targets"
+        },
+        "fuenteUrl": "https://micitt.go.cr/el-sector-informa/expertos-de-tecnologia-del-sector-publico-analizaron-avances-en-digitalizacion",
+        "transiciones": [
+          {
+            "objetoTipo": "proyecto",
+            "objetoId": "ccss-aida",
+            "campo": "faseImplementacion",
+            "antes": "planificado",
+            "despues": "operativo"
+          },
+          {
+            "objetoTipo": "proyecto",
+            "objetoId": "ccss-depuracion-listas",
+            "campo": "titulo.es",
+            "antes": "CCSS IA Depuración Listas de Espera",
+            "despues": "CLEO: apoyo a la depuración de listas de espera"
+          },
+          {
+            "objetoTipo": "proyecto",
+            "objetoId": "ccss-lidia",
+            "campo": "titulo.es",
+            "antes": "LIDIA: modelos predictivos en EDUS",
+            "despues": "LIDIA: línea clínica de modelos predictivos"
+          },
+          {
+            "objetoTipo": "proyecto",
+            "objetoId": "micitt-conecta",
+            "campo": "datosConocidos",
+            "antes": "Diagnóstico con 30 instituciones",
+            "despues": "Diagnóstico, financiamiento reportado y metas a 2030"
+          }
+        ]
+      },
       {
         "id": "revision-catalogo-seguimiento-2026-11-20-lunit",
         "fecha": "2026-11-20",

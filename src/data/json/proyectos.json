@@ -1170,40 +1170,45 @@
     },
     "institucionId": "ccss",
     "categoria": "salud",
-    "estado": "planificado",
+    "estado": "operativo",
     "desde": "2025",
     "descripcion": {
-      "es": "Asistente Inteligente Digital para la Atención anunciado por la CCSS para apoyar decisiones clínicas en tiempo real e integrarse con EDUS dentro de la estrategia de fortalecimiento del primer nivel.",
-      "en": "Intelligent Digital Assistant for Care announced by CCSS to support real-time clinical decisions and integrate with EDUS as part of its primary-care strengthening strategy."
+      "es": "Asistente clínico de la CCSS concebido para apoyar al personal del primer nivel de atención e integrarse con EDUS. MICITT lo reportó en producción el 24 de noviembre de 2026.",
+      "en": "CCSS clinical assistant designed to support primary care staff and integrate with EDUS. MICITT reported it in production on November 24, 2026."
     },
     "contexto": {
-      "es": "La fuente oficial usa tiempo futuro: indica que AIDA se desplegará. La estrategia contempla una fase piloto en 2026-2027, pero no se encontró evidencia pública posterior que confirme que AIDA ya entró en uso.",
-      "en": "The official source uses future tense: it states that AIDA will be deployed. The strategy includes a 2026-2027 pilot phase, but no later public evidence was found confirming that AIDA entered use."
+      "es": "El anuncio de 2025 planteaba un despliegue en áreas demostrativas. El comunicado del foro acredita que MICITT reportó producción y deja por precisar la fecha de inicio, los centros, los usuarios, la integración efectiva con EDUS y la técnica empleada. La ficha permanece en Seguimiento.",
+      "en": "The 2025 announcement planned a rollout in demonstration areas. The forum report records MICITT’s statement that AIDA is in production. The start date, facilities, users, actual EDUS integration, and technical approach remain to be established. The record remains under review."
     },
-    "fuenteUrl": "https://aissfa.ccss.sa.cr/noticias/noticia?v=101282054203",
+    "fuenteUrl": "https://micitt.go.cr/el-sector-informa/expertos-de-tecnologia-del-sector-publico-analizaron-avances-en-digitalizacion",
     "modeloVersion": 2,
     "tipoIniciativa": "componente-ia",
     "estadoCatalogo": "seguimiento",
-    "faseImplementacion": "planificado",
+    "faseImplementacion": "operativo",
     "estadoIA": "declarada-sin-tecnica",
     "evaluacion": {
       "existencia": {
         "estado": "confirmado",
         "fuenteIds": [
-          "ccss-aida-anuncio"
+          "ccss-aida-anuncio",
+          "micitt-foro-aida-2026"
         ]
       },
       "ejecucion": {
-        "estado": "no-determinado",
-        "fuenteIds": []
+        "estado": "parcialmente-confirmado",
+        "fuenteIds": [
+          "micitt-foro-aida-2026"
+        ]
       },
       "tecnicaIA": {
         "estado": "no-determinado",
         "fuenteIds": []
       },
       "usoOperativo": {
-        "estado": "no-determinado",
-        "fuenteIds": []
+        "estado": "parcialmente-confirmado",
+        "fuenteIds": [
+          "micitt-foro-aida-2026"
+        ]
       },
       "resultados": {
         "estado": "no-determinado",
@@ -1239,11 +1244,31 @@
           "en": "CCSS introduces a new strategy to strengthen primary care"
         },
         "fechaConsulta": "2026-08-19"
+      },
+      {
+        "id": "micitt-foro-aida-2026",
+        "url": "https://micitt.go.cr/el-sector-informa/expertos-de-tecnologia-del-sector-publico-analizaron-avances-en-digitalizacion",
+        "publicador": "MICITT",
+        "tipoFuente": "primaria-oficial",
+        "fechaPublicacion": "2026-11-24",
+        "respalda": [
+          "existencia",
+          "ejecucion",
+          "uso-operativo"
+        ],
+        "naturalezaAfirmacion": [
+          "hecho"
+        ],
+        "titulo": {
+          "es": "Foro de Transformación Digital 2026, apartado de la CCSS: AIDA en producción",
+          "en": "Digital Transformation Forum 2026, CCSS section: AIDA reported in production"
+        },
+        "fechaConsulta": "2026-11-29"
       }
     ],
     "fechaPrimeraEvidencia": "2025-11-11",
     "fechaAnuncio": "2025-11-11",
-    "fechaUltimaVerificacion": "2026-08-19",
+    "fechaUltimaVerificacion": "2026-11-29",
     "fechaProximaRevision": "2026-11-19",
     "objetivoDeclarado": {
       "es": "Apoyar decisiones clínicas en tiempo real desde el primer nivel de atención mediante una integración con EDUS.",
@@ -1253,18 +1278,22 @@
       {
         "es": "La Junta Directiva aprobó la estrategia general y la fuente oficial anuncia que AIDA se desplegará dentro de ella.",
         "en": "The Board approved the broader strategy, and the official source states that AIDA will be deployed within it."
+      },
+      {
+        "es": "MICITT ubica a AIDA entre las dos herramientas que reporta en producción en el ecosistema LIDIA.",
+        "en": "MICITT lists AIDA among the two tools it reports in production within the LIDIA ecosystem."
       }
     ],
     "datosNoDeterminados": [
       {
-        "es": "No se localizó evidencia posterior que confirme el inicio del despliegue de AIDA, su proveedor o su arquitectura técnica.",
-        "en": "No later evidence was found confirming the start of AIDA deployment, its vendor or its technical architecture."
+        "es": "Alcance clínico, fecha de inicio, establecimientos, proveedor, arquitectura técnica y protocolo operativo de supervisión humana.",
+        "en": "Clinical scope, start date, facilities, vendor, technical architecture, and operating protocol for human oversight."
       }
     ],
     "preguntasAbiertas": [
       {
-        "es": "¿Comenzó AIDA a utilizarse en alguna de las 15 áreas demostrativas durante 2026?",
-        "en": "Did AIDA begin being used in any of the 15 demonstration areas during 2026?"
+        "es": "¿En cuáles establecimientos se usa AIDA, con qué integración a EDUS y bajo qué reglas de revisión clínica?",
+        "en": "Which facilities use AIDA, how does it integrate with EDUS, and what clinical review rules apply?"
       }
     ],
     "relaciones": [
@@ -1281,24 +1310,24 @@
   {
     "id": "ccss-lidia",
     "titulo": {
-      "es": "LIDIA: modelos predictivos en EDUS",
-      "en": "LIDIA: predictive models in EDUS"
+      "es": "LIDIA: línea clínica de modelos predictivos",
+      "en": "LIDIA: clinical predictive modeling"
     },
     "institucionId": "ccss",
     "categoria": "salud",
     "estado": "piloto",
     "desde": "2023",
     "descripcion": {
-      "es": "Programa interno de cuatro modelos predictivos de salud (diabetes tipo 2, salud pulmonar, síndrome coronario agudo y cáncer de mama) sobre el EDUS. Identifica poblaciones en riesgo para que las clínicas las contacten antes del diagnóstico clínico.",
-      "en": "Internal program of four predictive health models (type 2 diabetes, lung health, acute coronary syndrome and breast cancer) running on EDUS. Identifies at-risk populations so clinics can reach out before formal diagnosis."
+      "es": "Esta ficha documenta cuatro líneas clínicas de la CCSS: diabetes tipo 2, mamografías, salud pulmonar y síndrome coronario agudo. El modelo de diabetes se probó en la Clínica Clorito Picado y usa aprendizaje automático con datos del EDUS.",
+      "en": "This record documents four CCSS clinical workstreams: type 2 diabetes, mammography, lung health, and acute coronary syndrome. The diabetes model was tested at Clínica Clorito Picado and uses machine learning with EDUS data."
     },
     "resultado": {
       "es": "El acta de Junta Directiva confirma el alcance inicial del modelo de diabetes y una propuesta de escalamiento. Teletica reportó más de un millón de registros analizados, 2,500 personas en riesgo, 1,800 contactadas y 130 ya diagnosticadas.",
       "en": "Board minutes confirm the initial scope of the diabetes model and a scaling proposal. Teletica reported more than one million records analyzed, 2,500 people at risk, 1,800 contacted and 130 already diagnosed."
     },
     "contexto": {
-      "es": "Se cuenta como piloto verificado porque un acta institucional confirma la ejecución, la técnica y el uso del modelo. Las cifras detalladas provienen de prensa y se presentan como resultados reportados, no como evaluación independiente.",
-      "en": "It counts as a verified pilot because institutional minutes confirm execution, technique and use of the model. Detailed figures come from the press and are presented as reported results, not an independent evaluation."
+      "es": "La clasificación de piloto verificado se refiere al modelo inicial de diabetes. En noviembre de 2026, la jefa del Proceso de Innovación de la CCSS reportó a Teletica avances del 40 % en diabetes, 20 % en mamografías, 20 % en salud pulmonar y 10 % en síndrome coronario agudo. Las cifras describen el avance informado de cada línea. Se esperan primeros resultados de una segunda versión del modelo de diabetes en abril de 2027. Mamografías sigue en investigación, con un convenio en preparación con el Banco Mundial y dos universidades estadounidenses. Para salud pulmonar, la CCSS prepara un convenio con la UCR y prevé un piloto en el Hospital México.",
+      "en": "The verified pilot classification applies to the original diabetes model. In November 2026, the head of the CCSS Innovation Process told Teletica that progress stood at 40% for diabetes, 20% for mammography, 20% for lung health, and 10% for acute coronary syndrome. These figures describe the reported progress of each workstream. Initial results from a second version of the diabetes model are expected in April 2027. The mammography workstream remains in research, with an agreement in preparation with the World Bank and two U.S. universities. For lung health, CCSS is preparing an agreement with the University of Costa Rica and plans a pilot at Hospital México."
     },
     "fuenteUrl": "https://www.teletica.com/salud/lidia-el-programa-de-inteligencia-artificial-que-crece-en-la-ccss-en-medio-de-un-dilema-etico_376322",
     "modeloVersion": 2,
@@ -1322,7 +1351,8 @@
       "tecnicaIA": {
         "estado": "confirmado",
         "fuenteIds": [
-          "ccss-lidia-acta-9504"
+          "ccss-lidia-acta-9504",
+          "ccss-edus-diabetes-ijic-2025"
         ]
       },
       "usoOperativo": {
@@ -1389,15 +1419,106 @@
           "en": "LIDIA, the artificial-intelligence program growing within CCSS"
         },
         "fechaConsulta": "2026-08-19"
+      },
+      {
+        "id": "ccss-edus-diabetes-ijic-2025",
+        "url": "https://doi.org/10.5334/ijic.ICIC24353",
+        "publicador": "International Journal of Integrated Care",
+        "tipoFuente": "academica",
+        "fechaPublicacion": "2025-04-09",
+        "respalda": [
+          "tecnica-ia"
+        ],
+        "naturalezaAfirmacion": [
+          "hecho"
+        ],
+        "titulo": {
+          "es": "Resumen de póster de autores de la CCSS sobre el modelo de aprendizaje automático para diabetes tipo 2 con datos del EDUS",
+          "en": "CCSS authors’ poster abstract on the type 2 diabetes machine learning model using EDUS data"
+        },
+        "fechaConsulta": "2026-11-23"
+      },
+      {
+        "id": "teletica-lidia-avances-2026",
+        "url": "https://www.teletica.com/nacional/casi-dos-anos-despues-de-presentar-proyecto-lidia-ccss-reporta-avances-entre-10-y-40_421246",
+        "publicador": "Teletica",
+        "tipoFuente": "prensa",
+        "fechaPublicacion": "2026-11-16",
+        "respalda": [
+          "existencia",
+          "meta"
+        ],
+        "naturalezaAfirmacion": [
+          "hecho",
+          "meta"
+        ],
+        "titulo": {
+          "es": "Declaraciones de la CCSS sobre el avance de las cuatro líneas de LIDIA",
+          "en": "CCSS statements on progress across LIDIA’s four workstreams"
+        },
+        "fechaConsulta": "2026-11-22"
+      },
+      {
+        "id": "teletica-lidia-mamografias-2026",
+        "url": "https://www.teletica.com/amp/salud/ccss-busca-apoyo-del-banco-mundial-para-desarrollar-ia-aplicada-a-mamografias_421431",
+        "publicador": "Teletica",
+        "tipoFuente": "prensa",
+        "fechaPublicacion": "2026-11-19",
+        "respalda": [
+          "objetivo-declarado"
+        ],
+        "naturalezaAfirmacion": [
+          "objetivo-declarado"
+        ],
+        "titulo": {
+          "es": "CCSS busca apoyo del Banco Mundial para desarrollar IA aplicada a mamografías",
+          "en": "CCSS seeks World Bank support to develop AI for mammography"
+        },
+        "fechaConsulta": "2026-11-22"
+      },
+      {
+        "id": "teletica-lidia-pulmonar-2026",
+        "url": "https://www.teletica.com/amp/nacional/modelo-de-lidia-de-la-ccss-para-detectar-enfermedades-pulmonares-sigue-en-fase-de-convenio_421517",
+        "publicador": "Teletica",
+        "tipoFuente": "prensa",
+        "fechaPublicacion": "2026-11-20",
+        "respalda": [
+          "objetivo-declarado"
+        ],
+        "naturalezaAfirmacion": [
+          "objetivo-declarado"
+        ],
+        "titulo": {
+          "es": "Modelo de LidIA de la CCSS para detectar enfermedades pulmonares sigue en fase de convenio",
+          "en": "CCSS is still preparing an agreement for LIDIA’s lung disease detection model"
+        },
+        "fechaConsulta": "2026-11-22"
+      },
+      {
+        "id": "micitt-foro-lidia-2026",
+        "url": "https://micitt.go.cr/el-sector-informa/expertos-de-tecnologia-del-sector-publico-analizaron-avances-en-digitalizacion",
+        "publicador": "MICITT",
+        "tipoFuente": "primaria-oficial",
+        "fechaPublicacion": "2026-11-24",
+        "respalda": [
+          "existencia"
+        ],
+        "naturalezaAfirmacion": [
+          "hecho"
+        ],
+        "titulo": {
+          "es": "Foro de Transformación Digital 2026, apartado de la CCSS: ecosistema LIDIA",
+          "en": "Digital Transformation Forum 2026, CCSS section: the LIDIA ecosystem"
+        },
+        "fechaConsulta": "2026-11-29"
       }
     ],
     "fechaPrimeraEvidencia": "2023",
-    "fechaInicioPiloto": "2023",
     "fechaUltimaVerificacion": "2026-08-19",
     "fechaProximaRevision": "2026-11-19",
     "objetivoDeclarado": {
-      "es": "Identificar personas con riesgo elevado de enfermedades mediante modelos predictivos sobre información del EDUS.",
-      "en": "Identify people at elevated disease risk through predictive models using EDUS information."
+      "es": "Apoyar la prevención y la detección temprana en la CCSS. El modelo de diabetes busca identificar a personas con riesgo elevado para ofrecerles seguimiento.",
+      "en": "Support prevention and early detection at CCSS. The diabetes model aims to identify people at elevated risk and offer them follow-up."
     },
     "resultadosVerificados": [
       {
@@ -1427,12 +1548,24 @@
       {
         "es": "No se localizaron métricas públicas de precisión, sensibilidad o falsos positivos auditadas independientemente.",
         "en": "No independently audited public metrics for accuracy, sensitivity or false positives were found."
+      },
+      {
+        "es": "Quedan por documentar la fecha exacta de inicio del piloto de diabetes, su continuidad clínica y el comienzo de pruebas en las otras líneas.",
+        "en": "The exact start date of the diabetes pilot, its continued clinical use, and the start of testing in the other workstreams remain to be documented."
       }
     ],
     "preguntasAbiertas": [
       {
         "es": "¿Qué protocolo institucional documenta la validación clínica, la revisión humana y el manejo de falsos positivos de LIDIA?",
         "en": "What institutional protocol documents LIDIA's clinical validation, human review and handling of false positives?"
+      },
+      {
+        "es": "¿Cuándo se formalizarán los convenios de mamografías y salud pulmonar y qué establecimientos harán las primeras pruebas?",
+        "en": "When will the mammography and lung health agreements be formalized, and which facilities will conduct the first tests?"
+      },
+      {
+        "es": "¿Cómo se organizan las siete iniciativas que MICITT atribuye al ecosistema y qué función cumple María?",
+        "en": "How are the seven initiatives MICITT attributes to the ecosystem organized, and what does María do?"
       }
     ],
     "relaciones": [
@@ -1440,8 +1573,8 @@
         "iniciativaId": "ccss-edus",
         "tipo": "depende-de",
         "nota": {
-          "es": "Los modelos se construyen sobre información contenida en EDUS.",
-          "en": "The models are built using information held in EDUS."
+          "es": "El modelo inicial de diabetes utiliza información del EDUS.",
+          "en": "The original diabetes model uses EDUS data."
         }
       },
       {
@@ -1451,6 +1584,12 @@
           "es": "La coincidencia en cáncer de mama no demuestra equivalencia entre LIDIA y el piloto CCSS–Roche con Lunit. Su relación queda por esclarecer.",
           "en": "The shared breast-cancer purpose does not establish equivalence between LIDIA and the CCSS–Roche pilot with Lunit. Their relationship remains to be clarified."
         }
+      }
+    ],
+    "datosConocidos": [
+      {
+        "es": "El piloto verificado corresponde al modelo inicial de diabetes. MICITT también usa LIDIA para una cartera de siete iniciativas que incluye AIDA, María y CLEO. La composición completa de esa cartera está por documentar.",
+        "en": "The verified pilot concerns the original diabetes model. MICITT also uses LIDIA for a portfolio of seven initiatives that includes AIDA, María, and CLEO. The full portfolio remains to be documented."
       }
     ]
   },
@@ -1616,20 +1755,20 @@
   {
     "id": "ccss-depuracion-listas",
     "titulo": {
-      "es": "CCSS IA Depuración Listas de Espera",
-      "en": "CCSS AI Wait-list Cleanup"
+      "es": "CLEO: apoyo a la depuración de listas de espera",
+      "en": "CLEO: support for waiting-list cleanup"
     },
     "institucionId": "ccss",
     "categoria": "salud",
     "estado": "piloto",
     "desde": "2026",
     "descripcion": {
-      "es": "Herramienta de la CCSS para contactar personas y apoyar la depuración de listas de espera. El piloto usa canales automatizados, pero toda modificación de un registro requiere validación del personal institucional.",
-      "en": "CCSS tool for contacting people and supporting waiting-list cleanup. The pilot uses automated channels, but every record change requires validation by institutional staff."
+      "es": "Herramienta de la CCSS para contactar a personas en listas de espera por correo, WhatsApp y llamada automatizada. El piloto se inició en el Hospital Calderón Guardia. El personal de la CCSS valida cualquier cambio en los registros.",
+      "en": "CCSS tool for contacting people on waiting lists through email, WhatsApp, and automated calls. The pilot began at Hospital Calderón Guardia. CCSS staff validate any changes to records."
     },
     "contexto": {
-      "es": "Se mantiene en seguimiento porque la institución documenta el piloto y la supervisión humana, pero no publica el proveedor, la arquitectura ni una técnica de IA verificable. Las cifras generales de listas de espera no se atribuyen a la herramienta.",
-      "en": "It remains under review because the institution documents the pilot and human oversight but does not publish the vendor, architecture or a verifiable AI technique. General waiting-list figures are not attributed to the tool."
+      "es": "MICITT volvió a identificar a CLEO como piloto del ecosistema LIDIA el 24 de noviembre de 2026. La técnica de IA y la continuidad o ampliación del piloto quedan pendientes de documentar. Las cifras generales de listas de espera conservan su alcance institucional.",
+      "en": "MICITT again identified CLEO as a pilot in the LIDIA ecosystem on November 24, 2026. The AI technique and any continuation or expansion of the pilot remain to be documented. General waiting-list figures retain their institution-wide scope."
     },
     "fuenteUrl": "https://www.ccss.sa.cr/noticias/noticia?v=752326066172",
     "modeloVersion": 2,
@@ -1641,13 +1780,15 @@
       "existencia": {
         "estado": "confirmado",
         "fuenteIds": [
-          "ccss-cleo-oficial"
+          "ccss-cleo-oficial",
+          "micitt-foro-cleo-2026"
         ]
       },
       "ejecucion": {
         "estado": "confirmado",
         "fuenteIds": [
-          "ccss-cleo-oficial"
+          "ccss-cleo-oficial",
+          "micitt-foro-cleo-2026"
         ]
       },
       "tecnicaIA": {
@@ -1694,11 +1835,30 @@
           "en": "CCSS introduces a tool to clean up waiting lists"
         },
         "fechaConsulta": "2026-08-19"
+      },
+      {
+        "id": "micitt-foro-cleo-2026",
+        "url": "https://micitt.go.cr/el-sector-informa/expertos-de-tecnologia-del-sector-publico-analizaron-avances-en-digitalizacion",
+        "publicador": "MICITT",
+        "tipoFuente": "primaria-oficial",
+        "fechaPublicacion": "2026-11-24",
+        "respalda": [
+          "existencia",
+          "ejecucion"
+        ],
+        "naturalezaAfirmacion": [
+          "hecho"
+        ],
+        "titulo": {
+          "es": "Foro de Transformación Digital 2026, apartado de la CCSS: CLEO en piloto",
+          "en": "Digital Transformation Forum 2026, CCSS section: CLEO reported in pilot"
+        },
+        "fechaConsulta": "2026-11-29"
       }
     ],
     "fechaPrimeraEvidencia": "2026-05",
     "fechaInicioPiloto": "2026-07",
-    "fechaUltimaVerificacion": "2026-08-19",
+    "fechaUltimaVerificacion": "2026-11-29",
     "fechaProximaRevision": "2026-11-19",
     "objetivoDeclarado": {
       "es": "Contactar personas en lista de espera y ayudar a depurar registros con validación humana previa a cualquier cambio.",
@@ -1714,6 +1874,12 @@
       {
         "es": "No se publicaron el proveedor, el modelo técnico ni resultados del piloto atribuibles a la herramienta.",
         "en": "The vendor, technical model and pilot results attributable to the tool were not published."
+      }
+    ],
+    "preguntasAbiertas": [
+      {
+        "es": "¿Qué técnica utiliza CLEO y en cuáles centros sigue funcionando el piloto?",
+        "en": "What technique does CLEO use, and at which facilities is the pilot still running?"
       }
     ]
   },
@@ -2531,11 +2697,33 @@
           "en": "Costa Rica launches CRI/003 Conecta to advance interoperability"
         },
         "fechaConsulta": "2026-08-19"
+      },
+      {
+        "id": "micitt-foro-conecta-2026",
+        "url": "https://micitt.go.cr/el-sector-informa/expertos-de-tecnologia-del-sector-publico-analizaron-avances-en-digitalizacion",
+        "publicador": "MICITT",
+        "tipoFuente": "primaria-oficial",
+        "fechaPublicacion": "2026-11-24",
+        "respalda": [
+          "existencia",
+          "objetivo-declarado",
+          "meta"
+        ],
+        "naturalezaAfirmacion": [
+          "hecho",
+          "objetivo-declarado",
+          "meta"
+        ],
+        "titulo": {
+          "es": "Foro de Transformación Digital 2026, cooperación con Luxemburgo para CONECTA",
+          "en": "Digital Transformation Forum 2026, Luxembourg cooperation for CONECTA"
+        },
+        "fechaConsulta": "2026-11-29"
       }
     ],
     "fechaPrimeraEvidencia": "2026-03",
     "fechaAnuncio": "2026-03",
-    "fechaUltimaVerificacion": "2026-08-19",
+    "fechaUltimaVerificacion": "2026-11-29",
     "fechaProximaRevision": "2027-02-19",
     "objetivoDeclarado": {
       "es": "Definir y adoptar un modelo nacional de interoperabilidad gubernamental basado en X-Road.",
@@ -2545,12 +2733,24 @@
       {
         "es": "Treinta instituciones participaron en un diagnóstico para construir la hoja de ruta de adopción.",
         "en": "Thirty institutions participated in a diagnostic exercise to build the adoption roadmap."
+      },
+      {
+        "es": "MICITT reportó €10 millones de cooperación de Luxemburgo y €919.744 de contrapartida nacional para el programa 2025–2030, con participación del MICITT y MIDEPLAN.",
+        "en": "MICITT reported €10 million in Luxembourg cooperation and €919,744 in national counterpart funding for the 2025–2030 program, with MICITT and MIDEPLAN participation."
+      },
+      {
+        "es": "Entre las metas están integrar más de 10 conjuntos de datos geoespaciales, formar a más de 300 personas, establecer un modelo de interoperabilidad en cuatro sectores y modernizar servicios públicos hasta 2030.",
+        "en": "Targets include integrating more than 10 geospatial datasets, training more than 300 people, establishing an interoperability model in four sectors, and modernizing public services through 2030."
       }
     ],
     "datosNoDeterminados": [
       {
         "es": "La participación en el taller no demuestra que X-Road ya esté integrado u operativo en las 30 instituciones.",
         "en": "Participation in the workshop does not demonstrate that X-Road is already integrated or operational in all 30 institutions."
+      },
+      {
+        "es": "Desembolsos y grado de cumplimiento de las metas anunciadas en el foro.",
+        "en": "Disbursements and progress toward the targets announced at the forum."
       }
     ]
   },
@@ -6394,6 +6594,162 @@
           "hecho",
           "objetivo-declarado"
         ]
+      }
+    ]
+  },
+  {
+    "id": "cetac-ia-contratacion-publica",
+    "titulo": {
+      "es": "Plataforma de IA para contratación pública de Aviación Civil",
+      "en": "Civil Aviation AI platform for public procurement"
+    },
+    "institucionId": "cetac",
+    "categoria": "infraestructura",
+    "estado": "planificado",
+    "desde": "2026",
+    "descripcion": {
+      "es": "Suscripción de Aviación Civil a una plataforma con IA para consultar normativa, jurisprudencia y expedientes de contratación pública y asistir en la revisión de pliegos. Los borradores quedan sujetos a revisión del personal responsable.",
+      "en": "Civil Aviation subscription to an AI platform for consulting public procurement rules, case law, and procurement dossiers and assisting with tender review. Staff are responsible for reviewing drafts."
+    },
+    "contexto": {
+      "es": "SICOP registra adjudicación a AJSXXI el 25 de noviembre de 2026, contrato notificado el 26 y orden registrada el 27 con fecha de ejecución del 4 de diciembre. La decisión inicial registra una estimación total de ₡24 millones y un tope anual de ₡6 millones en modalidad según demanda. La recepción del servicio y su uso quedan por documentar.",
+      "en": "SICOP records an award to AJSXXI on November 25, 2026, contract notification on November 26, and a start order recorded on November 27 with December 4 as the execution date. The initial decision records a ₡24 million total estimate and a ₡6 million annual cap under an on-demand arrangement. Service acceptance and use remain to be documented."
+    },
+    "fuenteUrl": "https://www.sicop.go.cr/moduloPcont/pcont/ctract/es/CE_CEJ_ESQ002.jsp?cartelNo=20261101479&cartelSeq=00",
+    "modeloVersion": 2,
+    "tipoIniciativa": "sistema-ia",
+    "estadoCatalogo": "seguimiento",
+    "faseImplementacion": "planificado",
+    "estadoIA": "declarada-sin-tecnica",
+    "evaluacion": {
+      "existencia": {
+        "estado": "confirmado",
+        "fuenteIds": [
+          "cetac-sicop-expediente"
+        ]
+      },
+      "ejecucion": {
+        "estado": "parcialmente-confirmado",
+        "fuenteIds": [
+          "cetac-sicop-acto-final",
+          "cetac-sicop-orden-inicio"
+        ]
+      },
+      "tecnicaIA": {
+        "estado": "no-determinado",
+        "fuenteIds": []
+      },
+      "usoOperativo": {
+        "estado": "no-determinado",
+        "fuenteIds": []
+      },
+      "resultados": {
+        "estado": "no-determinado",
+        "fuenteIds": []
+      },
+      "gobernanza": {
+        "estado": "parcialmente-confirmado",
+        "fuenteIds": [
+          "cetac-sicop-decision-inicial"
+        ]
+      }
+    },
+    "fuentes": [
+      {
+        "id": "cetac-sicop-expediente",
+        "url": "https://www.sicop.go.cr/moduloPcont/pcont/ctract/es/CE_CEJ_ESQ002.jsp?cartelNo=20261101479&cartelSeq=00",
+        "publicador": "Consejo Técnico de Aviación Civil / SICOP",
+        "tipoFuente": "primaria-oficial",
+        "fechaPublicacion": "2026-11-11",
+        "respalda": [
+          "existencia",
+          "ejecucion"
+        ],
+        "naturalezaAfirmacion": [
+          "hecho"
+        ],
+        "titulo": {
+          "es": "Expediente 2026LD-000123-0006600001, pliego, acto final y contrato notificado",
+          "en": "Dossier 2026LD-000123-0006600001, tender, award, and contract notification"
+        },
+        "fechaConsulta": "2026-11-29"
+      },
+      {
+        "id": "cetac-sicop-decision-inicial",
+        "url": "https://www.sicop.go.cr/moduloPcont/pcont/ctract/es/CE_SCJ_GSQ003_C.jsp?isPopup=Y&contract_req_no=SC202611000223",
+        "publicador": "Consejo Técnico de Aviación Civil / SICOP",
+        "tipoFuente": "primaria-oficial",
+        "fechaPublicacion": "2026-11-04",
+        "respalda": [
+          "objetivo-declarado",
+          "gobernanza"
+        ],
+        "naturalezaAfirmacion": [
+          "hecho",
+          "objetivo-declarado"
+        ],
+        "titulo": {
+          "es": "Decisión inicial DGAC-DFA-PROV-OF-175-2026, presupuesto (pp. 6 y 11) y especificaciones (pp. 13–14)",
+          "en": "Initial decision DGAC-DFA-PROV-OF-175-2026, budget (pp. 6 and 11) and specifications (pp. 13–14)"
+        },
+        "fechaConsulta": "2026-11-29"
+      },
+      {
+        "id": "cetac-sicop-acto-final",
+        "url": "https://www.sicop.go.cr/moduloOferta/search/EP_SEJ_COQ623.jsp?cartelNo=20261101479&cartelSeq=00&adjuSeqno=1386641-&isPopUp=Y&isViewExamResult=Y&execTypeEnd=F",
+        "publicador": "Consejo Técnico de Aviación Civil / SICOP",
+        "tipoFuente": "primaria-oficial",
+        "fechaPublicacion": "2026-11-25",
+        "respalda": [
+          "ejecucion"
+        ],
+        "naturalezaAfirmacion": [
+          "hecho"
+        ],
+        "titulo": {
+          "es": "Acto final 0252026001800166, adjudicación a AJSXXI",
+          "en": "Final act 0252026001800166, award to AJSXXI"
+        },
+        "fechaConsulta": "2026-11-29"
+      },
+      {
+        "id": "cetac-sicop-orden-inicio",
+        "url": "https://www.sicop.go.cr/moduloPcont/pcont/ctract/co/Ce_SolInfoDetalleOpViewExp.jsp?reqSeqno=1354727&is_Exp=Y",
+        "publicador": "Dirección General de Aviación Civil / SICOP",
+        "tipoFuente": "primaria-oficial",
+        "fechaPublicacion": "2026-11-27",
+        "respalda": [
+          "ejecucion",
+          "meta"
+        ],
+        "naturalezaAfirmacion": [
+          "hecho",
+          "meta"
+        ],
+        "titulo": {
+          "es": "Orden de inicio DGAC-DFA-PROV-OF-0228-2026, fecha prevista de ejecución 4 de diciembre",
+          "en": "Start order DGAC-DFA-PROV-OF-0228-2026, scheduled execution date December 4"
+        },
+        "fechaConsulta": "2026-11-29"
+      }
+    ],
+    "fechaPrimeraEvidencia": "2026-11-04",
+    "fechaAnuncio": "2026-11-11",
+    "fechaUltimaVerificacion": "2026-11-29",
+    "objetivoDeclarado": {
+      "es": "Apoyar la consulta y el análisis de contratación pública con fuentes verificables y borradores revisables por el personal.",
+      "en": "Support public procurement research and analysis with traceable sources and drafts that staff can review."
+    },
+    "datosNoDeterminados": [
+      {
+        "es": "Nombre comercial, modelo o arquitectura de IA, entrega, activación, consumo y condiciones de uso institucional.",
+        "en": "Commercial product name, AI model or architecture, delivery, activation, usage volumes, and institutional operating conditions."
+      }
+    ],
+    "preguntasAbiertas": [
+      {
+        "es": "¿Qué plataforma se entregó, cuándo se habilitó el acceso y cómo se comprueban las referencias de sus borradores?",
+        "en": "Which platform was delivered, when was access enabled, and how are the references in its drafts checked?"
       }
     ]
   }

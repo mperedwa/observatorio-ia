@@ -10,8 +10,8 @@ const ROOT = process.cwd();
 const API_DIR = join(ROOT, 'public', 'api');
 const SOURCE_SCHEMA_DIR = join(ROOT, 'src', 'data', 'schemas');
 const SOURCE_DATA_DIR = join(ROOT, 'src', 'data', 'json');
-const RELEASE_ID = '2026-11-20-r22';
-const PREVIOUS_RELEASE_ID = '2026-11-05-r19';
+const RELEASE_ID = '2026-11-29-r23';
+const PREVIOUS_RELEASE_ID = '2026-11-20-r22';
 const HISTORICAL_RELEASE_ID = '2026-08-22-r8';
 
 const ORIGINAL_ENDPOINTS = [
@@ -170,7 +170,7 @@ function readIndexHtml(locale: 'es' | 'en') {
   return load(readFileSync(filename, 'utf8'));
 }
 
-describe('API pública estática R22', () => {
+describe('API pública estática R23', () => {
   it('conserva las siete rutas originales y suma cinco rutas complementarias', () => {
     const manifest = readJson<Manifest>('index.json');
     const urls = manifest.endpoints.map(({ url }) => url);
@@ -206,15 +206,15 @@ describe('API pública estática R22', () => {
   it('declara unidades y conteos coherentes para cada colección', () => {
     const manifest = readJson<Manifest>('index.json');
     const expectedCounts: Record<string, number> = {
-      proyectos: 48,
-      instituciones: 22,
+      proyectos: 49,
+      instituciones: 23,
       legislacion: 7,
       indicadores: 7,
       brechas: 7,
       'enia-acciones': 129,
       monitoreo: 8,
       'marco-pais': 4,
-      historial: 69,
+      historial: 71,
       coyuntura: 2,
       recursos: 19,
       codebook: 11,
@@ -234,7 +234,7 @@ describe('API pública estática R22', () => {
 
     expect(manifest.dataRelease).toMatchObject({
       id: RELEASE_ID,
-      date: '2026-11-20',
+      date: '2026-11-29',
       manifestUrl: `/api/releases/${RELEASE_ID}/release.json`,
     });
     expect(manifest.documentation).toEqual({ es: '/api/', en: '/api/en/' });
@@ -302,13 +302,13 @@ describe('API pública estática R22', () => {
     }>('releases/index.json');
 
     expect(release.id).toBe(RELEASE_ID);
-    expect(release.date).toBe('2026-11-20');
+    expect(release.date).toBe('2026-11-29');
     expect(release.immutable).toBe(true);
     expect(readFileSync(join(API_DIR, 'releases', RELEASE_ID, 'release.lock'), 'utf8')).toContain(
       `release=${RELEASE_ID}`,
     );
     expect(releaseIndex.latest).toBe(RELEASE_ID);
-    expect(releaseIndex.releases).toHaveLength(15);
+    expect(releaseIndex.releases).toHaveLength(16);
     expect(releaseIndex.releases.find(({ id }) => id === RELEASE_ID)).toMatchObject({
       bytes: byteLength(releaseText),
       sha256: digest(releaseText),
@@ -381,7 +381,7 @@ describe('API pública estática R22', () => {
     expect(bundle.release.id).toBe(RELEASE_ID);
     expect(Object.keys(bundle.datasets)).toHaveLength(11);
     expect(bundle.datasets.monitoreo).toBeUndefined();
-    expect(bundle.datasets.proyectos.count).toBe(48);
+    expect(bundle.datasets.proyectos.count).toBe(49);
     expect(bundle.datasets['enia-acciones'].count).toBe(129);
 
     const legislationCsvFile = downloads.files.find(({ url }) =>
@@ -567,8 +567,8 @@ describe('API pública estática R22', () => {
     ) as unknown;
     const endpoint = readJson<ApiEnvelope>('proyectos.json');
 
-    expect(endpoint.count).toBe(48);
-    expect(endpoint.lastUpdate).toBe('2026-11-20T00:00:00.000Z');
+    expect(endpoint.count).toBe(49);
+    expect(endpoint.lastUpdate).toBe('2026-11-29T00:00:00.000Z');
     expect(endpoint.data).toEqual(source);
   });
 
@@ -577,6 +577,6 @@ describe('API pública estática R22', () => {
 
     expect(payload.count).toBe(8);
     expect(payload.data.frentes).toHaveLength(8);
-    expect(payload.data.revisiones).toHaveLength(26);
+    expect(payload.data.revisiones).toHaveLength(29);
   });
 });

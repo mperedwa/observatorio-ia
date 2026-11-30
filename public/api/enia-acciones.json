@@ -1,12 +1,12 @@
 {
   "version": "0.1.0",
-  "lastUpdate": "2026-11-20T00:00:00.000Z",
+  "lastUpdate": "2026-11-29T00:00:00.000Z",
   "count": 129,
   "source": "https://observatorioia.org",
   "license": "CC BY 4.0",
   "data": {
     "schemaVersion": 2,
-    "fechaCorte": "2026-11-20",
+    "fechaCorte": "2026-11-29",
     "fuente": {
       "titulo": {
         "es": "Plan de Acción de la Estrategia Nacional de Inteligencia Artificial de Costa Rica",
@@ -3171,7 +3171,29 @@
               }
             },
             "recomendacionEditorial": "investigar-como-seguimiento",
-            "fechaUltimaRevision": "2026-08-21"
+            "fechaUltimaRevision": "2026-11-29",
+            "evidenciasExternas": [
+              {
+                "id": "micitt-foro-ccss-2026-11-24",
+                "titulo": {
+                  "es": "Foro de Transformación Digital 2026, apartado de la CCSS",
+                  "en": "Digital Transformation Forum 2026, CCSS section"
+                },
+                "url": "https://micitt.go.cr/el-sector-informa/expertos-de-tecnologia-del-sector-publico-analizaron-avances-en-digitalizacion",
+                "publicador": "MICITT",
+                "fechaPublicacion": "2026-11-24",
+                "fechaConsulta": "2026-11-29",
+                "respalda": [
+                  "existencia",
+                  "ejecucion",
+                  "uso-operativo"
+                ]
+              }
+            ],
+            "notasEditoriales": {
+              "es": "MICITT reportó AIDA en producción y CLEO en piloto como parte del ecosistema LIDIA. La fuente aporta evidencia sobre esas herramientas. Falta la medición oficial del avance acumulado de la cartera prevista en la página 30 del Plan.",
+              "en": "MICITT reported AIDA in production and CLEO at pilot stage as part of the LIDIA ecosystem. This adds evidence on those tools. The official cumulative portfolio progress measure specified on page 30 of the Plan remains pending."
+            }
           },
           {
             "id": "enia-4-1-3-16",
@@ -3196,8 +3218,8 @@
                 "ccss-lidia"
               ],
               "fundamento": {
-                "es": "LIDIA confirma modelos predictivos clínicos sobre EDUS y coincide con una parte sustantiva del objetivo. La intervención es más amplia: incluye patrones epidemiológicos, patologías y comportamientos, y no nombra a LIDIA.",
-                "en": "LIDIA confirms clinical predictive models using EDUS and matches a substantial part of the objective. The intervention is broader: it includes epidemiological patterns, pathologies and service behavior, and does not name LIDIA."
+                "es": "El piloto de diabetes de LIDIA documenta el uso de un modelo predictivo sobre datos del EDUS y cubre parte del objetivo. La intervención incluye además patrones epidemiológicos, otras patologías y comportamientos. Falta el avance oficial de diseño e implementación del modelo previsto en el Plan.",
+                "en": "LIDIA’s diabetes pilot documents a predictive model using EDUS data and covers part of the objective. The action also includes epidemiological patterns, other conditions, and service behavior. An official measure of progress toward the model planned in ENIA remains pending."
               }
             },
             "recomendacionEditorial": "investigar-como-seguimiento",

@@ -1,8 +1,20 @@
 {
-  "latest": "2026-11-20-r22",
+  "latest": "2026-11-29-r23",
   "source": "https://observatorioia.org",
   "license": "CC BY 4.0",
   "releases": [
+    {
+      "id": "2026-11-29-r23",
+      "date": "2026-11-29",
+      "title": {
+        "es": "Corte R23 de CCSS, Aviación Civil y CONECTA",
+        "en": "R23 CCSS, Civil Aviation and CONECTA update"
+      },
+      "manifestUrl": "/api/releases/2026-11-29-r23/release.json",
+      "datasets": 11,
+      "bytes": 7522,
+      "sha256": "00dfbc507dcab3257f425d042ebb4e1495029806fb9a27ddc7ae38aa0b494a4c"
+    },
     {
       "id": "2026-11-20-r21",
       "date": "2026-11-20",

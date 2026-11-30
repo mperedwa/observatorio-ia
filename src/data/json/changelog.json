@@ -1,5 +1,31 @@
 [
   {
+    "fecha": "2026-11-29",
+    "tipo": "proyecto",
+    "actualizacion": {
+      "es": "AIDA incorpora el reporte de producción de MICITT y continúa en Seguimiento. La ficha de listas de espera identifica a CLEO y recoge el reporte de su fase piloto. LIDIA precisa que el piloto verificado corresponde a diabetes y distingue ese alcance del ecosistema de siete iniciativas. CONECTA añade el financiamiento informado y las metas hasta 2030.",
+      "en": "AIDA records MICITT’s production report and remains under review. The waiting-list record names CLEO and adds the report on its pilot stage. LIDIA specifies that the verified pilot covers diabetes and distinguishes it from the seven-initiative ecosystem. CONECTA adds the reported funding and goals through 2030."
+    },
+    "fuente": {
+      "es": "MICITT, Foro de Transformación Digital",
+      "en": "MICITT, Digital Transformation Forum"
+    },
+    "fuente_url": "https://micitt.go.cr/el-sector-informa/expertos-de-tecnologia-del-sector-publico-analizaron-avances-en-digitalizacion"
+  },
+  {
+    "fecha": "2026-11-29",
+    "tipo": "proyecto",
+    "actualizacion": {
+      "es": "Aviación Civil se incorpora en Seguimiento con una plataforma de IA para contratación pública. SICOP registra contrato notificado y orden de inicio con ejecución prevista para el 4 de diciembre. El catálogo reúne 49 iniciativas: 11 verificadas, 21 en seguimiento y 17 de ecosistema, en 23 instituciones u organismos.",
+      "en": "Civil Aviation is added under review with an AI platform for public procurement. SICOP records a notified contract and a start order with execution scheduled for December 4. The catalog contains 49 initiatives: 11 verified, 21 under review, and 17 ecosystem initiatives across 23 institutions or organizations."
+    },
+    "fuente": {
+      "es": "Consejo Técnico de Aviación Civil / SICOP",
+      "en": "Civil Aviation Technical Council / SICOP"
+    },
+    "fuente_url": "https://www.sicop.go.cr/moduloPcont/pcont/ctract/es/CE_CEJ_ESQ002.jsp?cartelNo=20261101479&cartelSeq=00"
+  },
+  {
     "fecha": "2026-11-20",
     "tipo": "proyecto",
     "actualizacion": {

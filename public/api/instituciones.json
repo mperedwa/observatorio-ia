@@ -1,7 +1,7 @@
 {
   "version": "0.1.0",
-  "lastUpdate": "2026-11-20T00:00:00.000Z",
-  "count": 22,
+  "lastUpdate": "2026-11-29T00:00:00.000Z",
+  "count": 23,
   "source": "https://observatorioia.org",
   "license": "CC BY 4.0",
   "data": [
@@ -45,12 +45,12 @@
       "url": "https://www.ccss.sa.cr/",
       "proyectosActivos": 8,
       "resumen": {
-        "es": "Ocho iniciativas documentadas: LIDIA como adopción verificada; AIDA, depuración de listas, monitoreo logístico y el piloto de Lunit en seguimiento; EDUS, REDIMED y formación TEC-CCSS como ecosistema y capacidades.",
-        "en": "Eight documented initiatives: LIDIA as verified adoption; AIDA, wait-list cleanup, logistics monitoring and the Lunit pilot under review; and EDUS, REDIMED and TEC-CCSS training as ecosystem and capabilities."
+        "es": "Ocho iniciativas: LIDIA en adopción verificada por el piloto de diabetes; AIDA, CLEO, monitoreo logístico y Lunit en Seguimiento; EDUS, REDIMED y formación TEC–CCSS en Ecosistema.",
+        "en": "Eight initiatives: LIDIA verified for its diabetes pilot; AIDA, CLEO, logistics monitoring, and Lunit under review; EDUS, REDIMED, and TEC–CCSS training in the ecosystem category."
       },
       "descripcion": {
-        "es": "EDUS funciona como infraestructura digital y LIDIA utiliza sus datos en modelos con piloto documentado. REDIMED combina una red de imágenes con un componente de IA en validación. La ficha de Lunit recoge un piloto anunciado de mamografías; su relación con REDIMED y LIDIA queda por esclarecer. Los registros distinguen infraestructura, formación, anuncios y uso acreditado.",
-        "en": "EDUS operates as digital infrastructure, and LIDIA uses its data in models with a documented pilot. REDIMED combines an imaging network with an AI component under validation. The Lunit record covers an announced mammography pilot; its relationship with REDIMED and LIDIA remains to be clarified. The records distinguish infrastructure, training, announcements and established use."
+        "es": "El modelo inicial de diabetes de LIDIA usa datos del EDUS. En noviembre de 2026, MICITT reportó AIDA en producción y CLEO en piloto dentro del ecosistema LIDIA. REDIMED y Lunit se documentan en fichas propias, con su alcance y evidencia de uso por separado.",
+        "en": "LIDIA’s original diabetes model uses EDUS data. In November 2026, MICITT reported AIDA in production and CLEO at pilot stage within the LIDIA ecosystem. REDIMED and Lunit have their own records documenting their scope and evidence of use."
       },
       "lecciones": {
         "es": "La infraestructura, la formación y un anuncio de despliegue son piezas relevantes, pero no prueban por sí solas que un sistema clínico esté operativo. Las fichas separan cada componente y publican los resultados según la naturaleza de su fuente.",
@@ -535,6 +535,28 @@
       "resumen": {
         "es": "Una iniciativa en seguimiento: contratación de un chatbot con IA para atención y trámites por WhatsApp y WebChat.",
         "en": "One initiative under review: procurement of an AI chatbot for inquiries and municipal services over WhatsApp and WebChat."
+      }
+    },
+    {
+      "id": "cetac",
+      "nombre": {
+        "es": "Consejo Técnico de Aviación Civil",
+        "en": "Civil Aviation Technical Council"
+      },
+      "nombreCorto": {
+        "es": "Aviación Civil",
+        "en": "Civil Aviation"
+      },
+      "tipo": "organo-publico",
+      "url": "https://www.dgac.go.cr/cms-site/acerca-de/consejo-tecnico",
+      "proyectosActivos": 1,
+      "resumen": {
+        "es": "Una iniciativa en Seguimiento: plataforma de apoyo a la contratación pública con IA, adquirida según demanda.",
+        "en": "One initiative under review: an AI-assisted public procurement platform procured on demand."
+      },
+      "descripcion": {
+        "es": "El Consejo es el comprador registrado en SICOP. La Unidad de Proveeduría Institucional de la Dirección General comunicó la orden de inicio del servicio.",
+        "en": "The Council is the buyer of record in SICOP. The Directorate General’s procurement unit issued the service start order."
       }
     }
   ]

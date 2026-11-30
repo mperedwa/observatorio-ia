@@ -15,14 +15,14 @@ export interface Counters {
 }
 
 export const COUNTERS: Counters = {
-  proyectos: 48,
-  iniciativasDocumentadas: 48,
+  proyectos: 49,
+  iniciativasDocumentadas: 49,
   adopcionVerificada: 11,
   verificadasCatalogo: 11,
-  seguimiento: 20,
+  seguimiento: 21,
   ecosistema: 17,
   descartadas: 0,
   pendientesMigracion: 0,
-  instituciones: 22,
+  instituciones: 23,
   legislacion: 7,
 };

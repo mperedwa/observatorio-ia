@@ -21,12 +21,12 @@ describe('presentación del catálogo', () => {
     });
   });
 
-  it('usa la fecha explícita que corresponde a la fase', () => {
+  it('usa la fecha de anuncio o primera evidencia cuando falta la fecha de inicio', () => {
     const lidia = proyectos.find((proyecto) => proyecto.id === 'ccss-lidia');
     const aida = proyectos.find((proyecto) => proyecto.id === 'ccss-aida');
     expect(lidia && obtenerFechaReferencia(lidia)).toEqual({
       fecha: '2023',
-      tipo: 'inicio-piloto',
+      tipo: 'primera-evidencia',
     });
     expect(aida && obtenerFechaReferencia(aida)).toEqual({
       fecha: '2025-11-11',
