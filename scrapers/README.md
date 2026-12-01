@@ -121,7 +121,7 @@ scrapers/
 
 ## GitHub Action
 
-`.github/workflows/scrape.yml` corre lunes/miércoles/viernes a las 12:00 UTC (06:00 CR). Clasifica las señales y, cuando hace falta revisión, abre GitHub Issues con las etiquetas `scrape-review` o `legislacion-update`. Los reportes se guardan como artefactos por 30 días; el workflow no crea branches, PR ni commits de datos.
+`.github/workflows/scrape.yml` se ejecuta solo bajo demanda y usa Ubuntu 24.04 con Playwright. Clasifica las señales y, cuando hace falta revisión, abre GitHub Issues con las etiquetas `scrape-review` o `legislacion-update`. Los reportes se guardan como artefactos por 30 días; el workflow no crea branches, PR ni commits de datos.
 
 Los monitores dedicados tienen su propia cadencia:
 
